@@ -1,0 +1,2 @@
+C:\Users\Kwasny\source\repos\Logic Games Platform\Server\x64\Debug\Server.exe
+E:\sem4\Sieci komputerowe\Logic Games Platform\Server\x64\Debug\Server.exe

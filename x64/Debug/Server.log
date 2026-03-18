@@ -1,5 +1,0 @@
-﻿  main.cpp
-E:\sem4\Sieci komputerowe\Logic Games Platform\Server\main.cpp(98,10): warning C4101: "clientMessage": lokalna zmienna, do której nie istnieje odwołanie
-  Tictactoe.cpp
-  Generowanie kodu...
-  Server.vcxproj -> E:\sem4\Sieci komputerowe\Logic Games Platform\Server\x64\Debug\Server.exe
